@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LeetCode Sync</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🔄 LeetCode Sync</h1>
+      <p class="subtitle">Auto-sync solutions to GitHub</p>
+    </header>
+
+    <form id="config-form">
+      <div class="form-group">
+        <label for="username">GitHub Username</label>
+        <input type="text" id="username" placeholder="your-username" required>
+      </div>
+
+      <div class="form-group">
+        <label for="repository">Repository Name</label>
+        <input type="text" id="repository" placeholder="leetcode-solutions" required>
+      </div>
+
+      <div class="form-group">
+        <label for="token">Personal Access Token</label>
+        <input type="password" id="token" placeholder="ghp_xxxxxxxxxxxx" required>
+        <span class="hint">Requires repo scope</span>
+      </div>
+
+      <div class="form-group toggle-group">
+        <label for="auto-sync">Auto Sync</label>
+        <label class="toggle">
+          <input type="checkbox" id="auto-sync" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="form-group toggle-group">
+        <label for="debug-logs">Debug Logs</label>
+        <label class="toggle">
+          <input type="checkbox" id="debug-logs">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="button-group">
+        <button type="button" id="validate-btn" class="btn btn-secondary">Validate</button>
+        <button type="submit" class="btn btn-primary">Save</button>
+      </div>
+    </form>
+
+    <div id="status" class="status hidden"></div>
+
+    <footer>
+      <a href="https://github.com/settings/tokens" target="_blank">Create Token</a>
+    </footer>
+  </div>
+
+  <script src="popup.js" type="module"></script>
+</body>
+</html>
